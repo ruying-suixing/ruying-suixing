@@ -11,7 +11,7 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: ShawnXxy/metrics@1e49d0b8b932624dd7762147e35ccc137eda09f1
+      - uses: lowlighter/metrics@latest
         with:
           filename: metrics.svg
           token: ${{ secrets.GH_TOKEN }}
@@ -47,6 +47,6 @@ jobs:
 
           plugin_gists: yes
 
-          plugin_achievements: yes
+          plugin_achievements: no
 
-          plugin_activity: yes
+          plugin_activity: no
