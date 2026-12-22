@@ -91,15 +91,15 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 19 November 2026 - To: 19 December 2026
+From: 20 November 2026 - To: 20 December 2026
 
-Total Time: 17 hrs 27 mins
+Total Time: 19 hrs 49 mins
 
-C++          7 hrs 33 mins         ██████████▓░░░░░░░░░░░░░░   42.17 %
-Markdown     2 hrs 58 mins         ████░░░░░░░░░░░░░░░░░░░░░   16.61 %
-CSS          1 hr 9 mins           █▓░░░░░░░░░░░░░░░░░░░░░░░   06.45 %
-JavaScript   1 hr 2 mins           █▒░░░░░░░░░░░░░░░░░░░░░░░   05.78 %
-TypeScript   1 hr 2 mins           █▒░░░░░░░░░░░░░░░░░░░░░░░   05.77 %
+C++          8 hrs 33 mins         ██████████▒░░░░░░░░░░░░░░   41.86 %
+Markdown     3 hrs 11 mins         ████░░░░░░░░░░░░░░░░░░░░░   15.60 %
+TypeScript   1 hr 45 mins          ██░░░░░░░░░░░░░░░░░░░░░░░   08.60 %
+CSS          1 hr 21 mins          █▓░░░░░░░░░░░░░░░░░░░░░░░   06.61 %
+JavaScript   1 hr 2 mins           █▒░░░░░░░░░░░░░░░░░░░░░░░   05.09 %
 ```
 
 <!--END_SECTION:waka-->
